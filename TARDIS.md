@@ -1,3 +1,7 @@
+> **THIS PAGE IS STILL A WORK IN PROGRESS**
+
+***
+
 # Growing a TARDIS coral
 **Phase 1:**
 
@@ -13,6 +17,3 @@
 
      Supply fuel to the cradle and use shears on the growing coral to carve it
 
-***
-
-THIS PAGE IS STILL A WORK IN PROGRESS
