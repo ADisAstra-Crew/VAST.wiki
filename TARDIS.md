@@ -3,6 +3,7 @@
 ***
 
 # Growing a TARDIS coral
+
 **Phase 1:**
 
      Place the items to begin Phase 1 into the cradle
