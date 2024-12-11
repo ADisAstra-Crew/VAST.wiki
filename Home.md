@@ -5,8 +5,6 @@
 
 VAST is a TARDIS Minecraft mod for Fabric 1.20.1
 
-
-
-> # THIS PAGE IS STILL A WORK IN PROGRESS
+> **THIS PAGE IS STILL A WORK IN PROGRESS**
 
 ***
